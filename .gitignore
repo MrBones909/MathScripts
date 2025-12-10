@@ -1,0 +1,13 @@
+# Build products
+[Bb]in/
+[Bb]uild/
+
+# Zed IDE
+.zed/
+.ropeproject/
+
+# Vim swap
+*.swp
+
+# Clang
+.cache/
