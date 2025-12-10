@@ -1,15 +1,37 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <getopt.h>
+
+// Long option definitions for CLI arg parsing
+struct option long_options[] = {
+	{"number", required_argument, NULL, 'n'},		// --number or -n
+	{"exponent", required_argument, NULL, 'e'}		// --exponent or -e
+};
+
 /**
  * @brief Calculate the given number to the given exponent.
  */
 int main(int argc, char *argv[]) {
-	int e; // exponent TODO: Get from command line
-	int num; // number TODO: Get from command line
-	int result;
-	for (int i = 0; i > e; i++) {
+	int num;
+	int e;
+
+	int opt;
+	while ((opt = getopt_long(argc, argv, "n:e:", long_options, NULL)) != -1) {
+		switch (opt) {
+			case 'n':
+				num = atoi(optarg);
+			case 'e':
+				e = atoi(optarg);
+		}
+	}
+
+	int result = num;
+
+	for (int i = 1; i < e; i++) {
 		result *= num;
 	}
 
-	// TODO: Print the result
+	printf("%d^%d = %d", num, e, result);
 
 	return 0;
 }
