@@ -6,9 +6,9 @@
 
 // Long option definitions for CLI arg parsing
 struct option long_options[] = {
-	{"days", required_argument, 0, 'd'},	// --days or -d
-	{"one", required_argument, 0, 'o'},		// --one or -o
-	{"three", required_argument, 0, 't'}	// --three or -t
+	{"days", required_argument, NULL, 'd'},	// --days or -d
+	{"one", required_argument, NULL, 'o'},		// --one or -o
+	{"three", required_argument, NULL, 't'}	// --three or -t
 };
 
 /**
