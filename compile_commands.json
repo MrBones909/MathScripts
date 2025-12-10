@@ -1,0 +1,26 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-o",
+      "bin/free_days_algo",
+      "free_days_algo.c"
+    ],
+    "directory": "/home/mr-bones/Coding/Learning/MathScripts",
+    "file": "/home/mr-bones/Coding/Learning/MathScripts/free_days_algo.c",
+    "output": "/home/mr-bones/Coding/Learning/MathScripts/bin/free_days_algo"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-o",
+      "bin/power",
+      "power.c"
+    ],
+    "directory": "/home/mr-bones/Coding/Learning/MathScripts",
+    "file": "/home/mr-bones/Coding/Learning/MathScripts/power.c",
+    "output": "/home/mr-bones/Coding/Learning/MathScripts/bin/power"
+  }
+]
